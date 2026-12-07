@@ -1,0 +1,2457 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark" data-theme="gold">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sri Ram R — AI &amp; Data Science | 2026 Liquid Glass Portfolio</title>
+    <meta name="description"
+        content="Sri Ram R (SR) — BUILD. CREATE. INNOVATE. AI & Data Science Student, Aspiring Software Developer, AI Enthusiast, and Creative Technology Designer." />
+
+    <!-- ========================================================================
+       1. BLOCKING PRE-PAINT ANTI-FOUC & THEME HYDRATION ENGINE
+       Reads localStorage('sr_portfolio_theme_v8') before body paints (0ms flash)
+       ======================================================================== -->
+    <script>
+        (function () {
+            var STORAGE_KEY = 'sr_portfolio_theme_v8';
+            var PRESETS = {
+                gold: {
+                    name: 'Cyber Gold',
+                    bg: '#050507',
+                    bgGrad: 'radial-gradient(circle at 20% 20%, #1C1406 0%, #050507 68%)',
+                    fg: '#F8FAFC',
+                    accent: '#F59E0B',
+                    accent2: '#FBBF24',
+                    rgb: '245, 158, 11',
+                    rgb2: '251, 191, 36',
+                    btnFg: '#050507'
+                },
+                'black-sapphire': {
+                    name: 'Black & Sapphire',
+                    bg: '#03050A',
+                    bgGrad: 'radial-gradient(circle at 20% 20%, #0F2859 0%, #03050A 64%)',
+                    fg: '#F8FAFC',
+                    accent: '#38BDF8',
+                    accent2: '#1D4ED8',
+                    rgb: '56, 189, 248',
+                    rgb2: '29, 78, 216',
+                    btnFg: '#03050A'
+                },
+                sapphire: {
+                    name: 'Deep Sapphire',
+                    bg: '#050C1F',
+                    bgGrad: 'radial-gradient(circle at 20% 20%, #0F2859 0%, #050C1F 70%)',
+                    fg: '#F8FAFC',
+                    accent: '#38BDF8',
+                    accent2: '#2563EB',
+                    rgb: '56, 189, 248',
+                    rgb2: '37, 99, 235',
+                    btnFg: '#050C1F'
+                },
+                graphite: {
+                    name: 'Matte Graphite',
+                    bg: '#08080A',
+                    bgGrad: 'radial-gradient(circle at 20% 20%, #181B22 0%, #08080A 68%)',
+                    fg: '#F8FAFC',
+                    accent: '#CBD5E1',
+                    accent2: '#94A3B8',
+                    rgb: '203, 213, 225',
+                    rgb2: '148, 163, 184',
+                    btnFg: '#08080A'
+                }
+            };
+
+            function hexToTuple(hex) {
+                var clean = String(hex || '').replace('#', '').trim();
+                if (clean.length !== 6) return '245, 158, 11';
+                var num = parseInt(clean, 16);
+                if (isNaN(num)) return '245, 158, 11';
+                return ((num >> 16) & 255) + ', ' + ((num >> 8) & 255) + ', ' + (num & 255);
+            }
+
+            function lightenHex(hex, amount) {
+                var clean = String(hex || '').replace('#', '').trim();
+                if (clean.length !== 6) return '#FBBF24';
+                var num = parseInt(clean, 16);
+                if (isNaN(num)) return '#FBBF24';
+                var r = Math.min(255, ((num >> 16) & 255) + amount);
+                var g = Math.min(255, ((num >> 8) & 255) + amount);
+                var b = Math.min(255, (num & 255) + amount);
+                return '#' + [r, g, b].map(function (v) { return v.toString(16).padStart(2, '0'); }).join('').toUpperCase();
+            }
+
+            function contrastFg(hex) {
+                var clean = String(hex || '').replace('#', '').trim();
+                if (clean.length !== 6) return '#050507';
+                var num = parseInt(clean, 16);
+                if (isNaN(num)) return '#050507';
+                var lum = (0.299 * ((num >> 16) & 255) + 0.587 * ((num >> 8) & 255) + 0.114 * (num & 255)) / 255;
+                return lum > 0.54 ? '#050507' : '#F8FAFC';
+            }
+
+            var root = document.documentElement;
+            var activeKey = 'gold';
+            var cfg = PRESETS.gold;
+
+            try {
+                var saved = window.localStorage.getItem(STORAGE_KEY);
+                if (saved) {
+                    var parsed = JSON.parse(saved);
+                    if (parsed && parsed.type === 'custom' && parsed.hex) {
+                        var sec = lightenHex(parsed.hex, 28);
+                        var tup = hexToTuple(parsed.hex);
+                        activeKey = 'custom';
+                        cfg = {
+                            name: parsed.hex.toUpperCase(),
+                            bg: '#03050A',
+                            bgGrad: 'radial-gradient(circle at 20% 20%, rgba(' + tup + ', 0.28) 0%, #03050A 68%)',
+                            fg: '#F8FAFC',
+                            accent: parsed.hex.toUpperCase(),
+                            accent2: sec,
+                            rgb: tup,
+                            rgb2: hexToTuple(sec),
+                            btnFg: contrastFg(parsed.hex)
+                        };
+                    } else if (parsed && parsed.key && PRESETS[parsed.key]) {
+                        activeKey = parsed.key;
+                        cfg = PRESETS[parsed.key];
+                    }
+                }
+            } catch (e) { }
+
+            root.setAttribute('data-theme', activeKey);
+            root.style.backgroundColor = cfg.bg;
+            root.style.setProperty('--bg', cfg.bg);
+            root.style.setProperty('--bg-gradient', cfg.bgGrad);
+            root.style.setProperty('--fg', cfg.fg);
+            root.style.setProperty('--accent', cfg.accent);
+            root.style.setProperty('--accent2', cfg.accent2);
+            root.style.setProperty('--accent-rgb', cfg.rgb);
+            root.style.setProperty('--accent2-rgb', cfg.rgb2);
+            root.style.setProperty('--btn-fg', cfg.btnFg);
+        })();
+    </script>
+
+    <!-- Typography: Plus Jakarta Sans, Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'system-ui', '-apple-system', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace']
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* ========================================================================
+       2. EXACT 2026 LIQUID GLASS OPTICAL SPECIFICATION
+       ======================================================================== */
+        :root {
+            --bg: #050507;
+            --bg-gradient: radial-gradient(circle at 20% 20%, #1C1406 0%, #050507 68%);
+            --fg: #F8FAFC;
+            --accent: #F59E0B;
+            --accent2: #FBBF24;
+            --accent-rgb: 245, 158, 11;
+            --accent2-rgb: 251, 191, 36;
+            --btn-fg: #050507;
+            --ease-kinetic: cubic-bezier(0.16, 1, 0.3, 1);
+            --ease-spring: cubic-bezier(0.22, 1.18, 0.36, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: var(--bg);
+            color: var(--fg);
+        }
+
+        body {
+            background: var(--bg-gradient);
+            color: var(--fg);
+            background-attachment: fixed;
+            font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+            position: relative;
+            min-height: 100vh;
+        }
+
+        /* Subtle Architectural Micro-Grid */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background-size: 48px 48px;
+            background-image:
+                linear-gradient(to right, rgba(255, 255, 255, 0.024) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.024) 1px, transparent 1px);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Exact Liquid Glass Card Formula */
+        .liquid-glass-card {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(20px) saturate(160%);
+            -webkit-backdrop-filter: blur(20px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            box-shadow: 0 8px 32px rgba(2, 6, 23, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            border-radius: 24px;
+        }
+
+        /* ========================================================================
+       3. DECOUPLED ZERO-FLICKER 60FPS 3D SPRING-TILT ARCHITECTURE
+       Outer .bento-card handles 3D perspective tilt ONLY (no backdrop-filter).
+       Inner .liquid-glass-layer holds static backdrop-filter (translateZ(0)).
+       ======================================================================== */
+        .bento-card {
+            position: relative;
+            height: 100%;
+            border-radius: 24px;
+            overflow: hidden;
+            isolation: isolate;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            transform: perspective(1000px) rotateX(0deg) rotateY(0deg) translate3d(0, 0, 0);
+            will-change: transform;
+        }
+
+        .liquid-glass-layer {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            transform: translateZ(0);
+        }
+
+        /* Dual-Layer Radial Spotlight & Curved Glass Specular Reflection */
+        .liquid-spotlight-layer {
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background:
+                radial-gradient(220px circle at var(--glint-x, 28%) var(--glint-y, 24%),
+                    rgba(255, 255, 255, 0.14),
+                    transparent 62%),
+                radial-gradient(460px circle at var(--spotlight-x, 50%) var(--spotlight-y, 50%),
+                    rgba(var(--accent-rgb), 0.19),
+                    transparent 52%),
+                radial-gradient(360px circle at var(--spotlight-x, 50%) var(--spotlight-y, 50%),
+                    rgba(var(--accent2-rgb), 0.13),
+                    transparent 58%);
+            opacity: 0.34;
+            transition: opacity 0.35s ease;
+            transform: translateZ(0);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .bento-card:hover .liquid-spotlight-layer {
+            opacity: 1;
+        }
+
+        /* Fresnel Edge Highlight */
+        .liquid-rim-layer {
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            padding: 1px;
+            background:
+                radial-gradient(320px circle at var(--spotlight-x, 50%) var(--spotlight-y, 50%),
+                    rgba(255, 255, 255, 0.65),
+                    rgba(var(--accent-rgb), 0.68) 35%,
+                    rgba(var(--accent2-rgb), 0.42) 56%,
+                    transparent 78%),
+                linear-gradient(135deg,
+                    rgba(255, 255, 255, 0.30) 0%,
+                    rgba(255, 255, 255, 0.05) 42%,
+                    transparent 70%,
+                    rgba(255, 255, 255, 0.14) 100%);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            opacity: 0.46;
+            transition: opacity 0.35s ease;
+            transform: translateZ(0);
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .bento-card:hover .liquid-rim-layer {
+            opacity: 1;
+        }
+
+        .bento-card-content {
+            position: relative;
+            z-index: 3;
+            height: 100%;
+        }
+
+        /* Top Glowing Scroll Progress Line */
+        #scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--accent) 0%, var(--accent2) 60%, var(--accent) 100%);
+            box-shadow: 0 0 12px rgba(var(--accent-rgb), 0.75);
+            transform-origin: 0% 50%;
+            transform: scaleX(0) translateZ(0);
+            z-index: 100;
+            pointer-events: none;
+            will-change: transform;
+        }
+
+        /* Ambient Refraction Orbs (GPU translate3d only) */
+        .ambient-orb {
+            position: fixed;
+            border-radius: 9999px;
+            pointer-events: none;
+            z-index: 0;
+            will-change: transform;
+            backface-visibility: hidden;
+            transform: translate3d(0, 0, 0);
+        }
+
+        #orb-primary {
+            background: radial-gradient(circle, rgba(var(--accent-rgb), 0.18) 0%, rgba(var(--accent2-rgb), 0.06) 55%, transparent 75%);
+            animation: orbDriftA 22s ease-in-out infinite alternate;
+        }
+
+        #orb-secondary {
+            background: radial-gradient(circle, rgba(var(--accent2-rgb), 0.15) 0%, rgba(var(--accent-rgb), 0.05) 55%, transparent 75%);
+            animation: orbDriftB 26s ease-in-out infinite alternate;
+        }
+
+        @keyframes orbDriftA {
+            0% {
+                transform: translate3d(0, 0, 0) scale(1);
+            }
+
+            100% {
+                transform: translate3d(34px, 24px, 0) scale(1.06);
+            }
+        }
+
+        @keyframes orbDriftB {
+            0% {
+                transform: translate3d(0, 0, 0) scale(1.04);
+            }
+
+            100% {
+                transform: translate3d(-36px, 28px, 0) scale(0.96);
+            }
+        }
+
+        /* Section Scroll Reveal Wrapper */
+        .reveal-wrap {
+            opacity: 0;
+            transform: translate3d(0, 20px, 0);
+            transition: opacity 0.68s var(--ease-kinetic), transform 0.68s var(--ease-kinetic);
+            transition-delay: var(--stagger, 0ms);
+            will-change: transform, opacity;
+        }
+
+        .reveal-wrap.is-visible {
+            opacity: 1;
+            transform: translate3d(0, 0, 0);
+        }
+
+        /* Static Liquid Glass Pills & Tags */
+        .liquid-pill {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(18px) saturate(160%);
+            -webkit-backdrop-filter: blur(18px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+            transform: translateZ(0);
+            transition: border-color 0.22s ease, color 0.22s ease, background-color 0.22s ease;
+        }
+
+        .liquid-pill:hover {
+            border-color: rgba(255, 255, 255, 0.30);
+        }
+
+        /* ========================================================================
+       4. MINIMAX (MINIMIZE / MAXIMIZE) LIQUID GLASS BAR & COLOUR OPTION BAR
+       ======================================================================== */
+        .liquid-dock {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(20px) saturate(160%);
+            -webkit-backdrop-filter: blur(20px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            box-shadow: 0 8px 32px rgba(2, 6, 23, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.30);
+            border-radius: 9999px;
+            transform: translateZ(0);
+            transition: transform 0.32s var(--ease-kinetic), opacity 0.22s ease, border-color 0.22s ease;
+        }
+
+        .liquid-dock.is-hidden-state {
+            opacity: 0;
+            pointer-events: none;
+            transform: translate3d(0, 10px, 0) scale(0.92);
+            position: absolute;
+        }
+
+        .liquid-dock.is-active-state {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translate3d(0, 0, 0) scale(1);
+            position: relative;
+        }
+
+        .minimax-pill-btn:hover {
+            border-color: rgba(var(--accent-rgb), 0.65);
+        }
+
+        /* Click-to-Open Floating Liquid Glass Colour Option Bar */
+        .colour-option-bar {
+            background: rgba(8, 12, 24, 0.86);
+            backdrop-filter: blur(20px) saturate(160%);
+            -webkit-backdrop-filter: blur(20px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            box-shadow: 0 12px 34px rgba(2, 6, 23, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+            transform-origin: bottom center;
+            transition: opacity 0.22s ease, transform 0.30s var(--ease-kinetic);
+            will-change: transform, opacity;
+        }
+
+        .colour-option-bar.is-closed {
+            opacity: 0;
+            pointer-events: none;
+            transform: translate3d(0, 8px, 0) scale(0.96);
+        }
+
+        .colour-option-bar.is-open {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translate3d(0, 0, 0) scale(1);
+        }
+
+        .colour-chip {
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(255, 255, 255, 0.04);
+            transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+        }
+
+        .colour-chip:hover {
+            background: rgba(255, 255, 255, 0.11);
+            border-color: rgba(255, 255, 255, 0.30);
+        }
+
+        .colour-chip.is-active {
+            background: rgba(var(--accent-rgb), 0.20);
+            border-color: rgba(var(--accent-rgb), 0.68);
+            color: #FFFFFF;
+        }
+
+        /* Dynamic Theme Utility Classes */
+        .theme-text-accent {
+            color: var(--accent);
+        }
+
+        .theme-text-accent2 {
+            color: var(--accent2);
+        }
+
+        .theme-bg-accent {
+            background-color: var(--accent);
+        }
+
+        .text-theme-gradient {
+            background: linear-gradient(135deg, var(--accent2) 0%, var(--accent) 55%, var(--accent2) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+Start-Process -FilePath (Resolve-Path ".\Sri Ram R — 2026 Liquid Glass Portfolio (1).html").Path
+        .theme-badge {
+            background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.20), rgba(255, 255, 255, 0.05));
+            border: 1px solid rgba(var(--accent-rgb), 0.36);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+            color: var(--accent2);
+        }
+
+        .theme-icon-box {
+            background: linear-gradient(145deg, rgba(var(--accent-rgb), 0.20) 0%, rgba(255, 255, 255, 0.06) 100%);
+            border: 1px solid rgba(var(--accent-rgb), 0.34);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+            color: var(--accent);
+        }
+
+        .theme-btn-primary {
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%);
+            border: 1px solid rgba(var(--accent-rgb), 0.45);
+            color: var(--btn-fg);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.42), 0 10px 28px -8px rgba(var(--accent-rgb), 0.48);
+        }
+
+        .theme-monogram {
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%);
+            color: var(--btn-fg);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.42);
+        }
+
+        .theme-glow-ring {
+            border-color: rgba(var(--accent-rgb), 0.38);
+        }
+
+        .theme-core-box {
+            background: linear-gradient(145deg, rgba(var(--accent-rgb), 0.20) 0%, rgba(255, 255, 255, 0.06) 50%, rgba(5, 8, 18, 0.72) 100%);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+        }
+
+        /* Hero Kinetic Typography */
+        .kinetic-mask {
+            display: inline-block;
+            overflow: hidden;
+            vertical-align: bottom;
+            padding-bottom: 0.06em;
+        }
+
+        .kinetic-word {
+            display: inline-block;
+            opacity: 0;
+            transform: translate3d(0, 105%, 0);
+            animation: kineticReveal 0.8s var(--ease-kinetic) forwards;
+            animation-delay: var(--delay, 0ms);
+            will-change: transform, opacity;
+        }
+
+        .hero-fade-up {
+            opacity: 0;
+            transform: translate3d(0, 18px, 0);
+            animation: heroFadeUp 0.76s var(--ease-kinetic) forwards;
+            animation-delay: var(--delay, 0ms);
+            will-change: transform, opacity;
+        }
+
+        @keyframes kineticReveal {
+            to {
+                opacity: 1;
+                transform: translate3d(0, 0, 0);
+            }
+        }
+
+        @keyframes heroFadeUp {
+            to {
+                opacity: 1;
+                transform: translate3d(0, 0, 0);
+            }
+        }
+
+        /* Magnetic Button */
+        .magnetic-btn {
+            transition: transform 0.25s var(--ease-spring), opacity 0.2s ease;
+            will-change: transform;
+        }
+
+        /* Filter Pill Active State */
+        .filter-pill.active {
+            background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.28), rgba(var(--accent2-rgb), 0.16));
+            border-color: rgba(var(--accent-rgb), 0.62);
+            color: #FFFFFF;
+        }
+
+        /* Project Card Filter Transition */
+        .project-card-wrap {
+            transition: transform 0.36s var(--ease-spring), opacity 0.26s ease;
+        }
+
+        .project-card-wrap.is-filtering-out {
+            opacity: 0;
+            transform: scale(0.96) translate3d(0, 8px, 0);
+        }
+
+        /* ========================================================================
+       5. SPRING MODALS & COMMAND PALETTE
+       ======================================================================== */
+        .spring-backdrop {
+            background: rgba(2, 6, 23, 0.76);
+            backdrop-filter: blur(18px) saturate(160%);
+            -webkit-backdrop-filter: blur(18px) saturate(160%);
+            opacity: 0;
+            transition: opacity 0.22s ease;
+        }
+
+        .spring-backdrop.is-open {
+            opacity: 1;
+        }
+
+        .spring-dialog {
+            background: rgba(12, 18, 34, 0.88);
+            backdrop-filter: blur(20px) saturate(160%);
+            -webkit-backdrop-filter: blur(20px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            box-shadow: 0 8px 32px rgba(2, 6, 23, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            border-radius: 24px;
+            opacity: 0;
+            transform: translate3d(0, 14px, 0) scale(0.96);
+            transition: transform 0.34s var(--ease-spring), opacity 0.22s ease;
+            will-change: transform, opacity;
+        }
+
+        .spring-backdrop.is-open .spring-dialog {
+            opacity: 1;
+            transform: translate3d(0, 0, 0) scale(1);
+        }
+
+        .cmd-item.is-selected {
+            background: rgba(255, 255, 255, 0.11);
+            border-color: rgba(var(--accent-rgb), 0.50);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .ambient-orb,
+            .kinetic-word,
+            .hero-fade-up {
+                animation: none !important;
+                opacity: 1 !important;
+                transform: none !important;
+            }
+
+            .reveal-wrap,
+            .bento-card,
+            .magnetic-btn,
+            .spring-dialog {
+                transition: none !important;
+                opacity: 1 !important;
+                transform: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased selection:bg-white/20 selection:text-white">
+    <!-- Top Glowing Scroll Progress Line -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- GPU-Stabilized Ambient Refraction Orbs -->
+    <div id="orb-primary" class="ambient-orb -top-44 -left-32 w-[520px] h-[520px]" aria-hidden="true"></div>
+    <div id="orb-secondary" class="ambient-orb top-[36%] -right-44 w-[540px] h-[540px]" aria-hidden="true"></div>
+
+    <!-- Top Minimal Identity Header -->
+    <header class="relative z-20 max-w-6xl mx-auto px-4 sm:px-8 pt-6 pb-2 flex items-center justify-between">
+        <a href="#top" class="inline-flex items-center gap-2.5 group">
+            <span
+                class="w-8 h-8 rounded-xl theme-monogram font-display font-extrabold text-xs tracking-tight flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+                SR
+            </span>
+            <span class="font-display font-bold text-sm tracking-tight text-white">Sri Ram R</span>
+        </a>
+
+        <div
+            class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full liquid-pill text-[11px] font-mono text-slate-200">
+            <span class="w-1.5 h-1.5 rounded-full theme-bg-accent"></span>
+            <span>AI &amp; Data Science</span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="top" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-8 pt-10 sm:pt-14 pb-28 space-y-24 sm:space-y-28">
+        <!-- ======================================================================
+         HERO SECTION (Strictly User's Most Important Identity Data)
+         ====================================================================== -->
+        <section aria-label="Introduction" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <!-- Left Column: Roles, Kinetic Headline & Tagline -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="hero-fade-up flex flex-wrap items-center gap-2" style="--delay: 40ms;">
+                    <span class="px-2.5 py-1 rounded-full theme-badge text-[11px] font-mono">AI &amp; Data Science
+                        Student</span>
+                    <span class="px-2.5 py-1 rounded-full liquid-pill text-[11px] font-mono text-slate-200">Aspiring
+                        Software
+                        Developer</span>
+                    <span class="px-2.5 py-1 rounded-full liquid-pill text-[11px] font-mono text-slate-200">AI
+                        Enthusiast</span>
+                    <span class="px-2.5 py-1 rounded-full liquid-pill text-[11px] font-mono text-slate-200">Creative
+                        Technology
+                        Designer</span>
+                </div>
+
+                <div class="space-y-2">
+                    <p class="hero-fade-up font-mono text-xs uppercase tracking-[0.22em] text-slate-300"
+                        style="--delay: 90ms;">
+                        Sri Ram R &mdash; Portfolio
+                    </p>
+                    <h1
+                        class="font-display font-extrabold text-4xl sm:text-6xl lg:text-[4.15rem] tracking-[-0.03em] leading-[1.04] text-white">
+                        <span class="block">
+                            <span class="kinetic-mask"><span class="kinetic-word"
+                                    style="--delay: 130ms;">BUILD.</span></span>
+                            <span class="kinetic-mask"><span class="kinetic-word text-theme-gradient"
+                                    style="--delay: 210ms;">CREATE.</span></span>
+                        </span>
+                        <span class="block">
+                            <span class="kinetic-mask"><span class="kinetic-word"
+                                    style="--delay: 290ms;">INNOVATE.</span></span>
+                        </span>
+                    </h1>
+                </div>
+
+                <p class="hero-fade-up text-base sm:text-lg text-slate-200/90 max-w-xl leading-relaxed font-normal"
+                    style="--delay: 370ms;">
+                    Exploring technology, developing intelligent solutions, and transforming ideas into digital
+                    experiences.
+                </p>
+
+                <div class="hero-fade-up flex flex-wrap items-center gap-3 pt-1" style="--delay: 450ms;">
+                    <a href="#projects"
+                        class="magnetic-btn theme-btn-primary inline-flex items-center gap-2 px-5 py-3 rounded-xl font-display font-bold text-sm">
+                        <span>Explore Projects</span>
+                        <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                    </a>
+
+                    <a href="#creative"
+                        class="magnetic-btn inline-flex items-center gap-2.5 px-4 py-3 rounded-xl liquid-pill text-slate-100 hover:text-white font-mono text-xs">
+                        <i data-lucide="box" class="w-3.5 h-3.5 theme-text-accent"></i>
+                        <span>3D Models &amp; Creative</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column: Liquid Glass Monogram Showcase -->
+            <div class="lg:col-span-5 hero-fade-up" style="--delay: 300ms;">
+                <div class="bento-card max-w-[500px] w-full mx-auto p-8 flex flex-col justify-between min-h-[340px]">
+                    <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                    <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                    <div class="liquid-rim-layer" aria-hidden="true"></div>
+
+                    <div class="bento-card-content flex flex-col justify-between space-y-6">
+                        <div class="flex items-center justify-between text-[11px] font-mono text-slate-300">
+                            <span>IDENTITY // SR</span>
+                            <span id="activeThemeLabel" class="theme-text-accent2">Cyber Gold</span>
+                        </div>
+
+                        <div class="relative mx-auto my-2 w-72 h-72 flex items-center justify-center">
+                            <div
+                                class="relative w-60 h-60 mx-auto p-1.5 rounded-3xl theme-core-box border border-white/25 overflow-hidden shadow-lg">
+                                <div class="w-full h-full rounded-2xl overflow-hidden">
+                                    <img src="profile.jpg" alt="Sri Ram R"
+                                        class="w-full h-full object-contain object-center" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-2.5 pt-3 border-t border-white/[0.15] text-center">
+                            <div class="rounded-xl liquid-pill py-2.5 px-2">
+                                <div class="font-display font-bold text-base text-white">05</div>
+                                <div class="text-[10px] font-mono text-slate-300 uppercase tracking-wider">Projects
+                                </div>
+                            </div>
+                            <div class="rounded-xl liquid-pill py-2.5 px-2">
+                                <div class="font-display font-bold text-base text-white">18</div>
+                                <div class="text-[10px] font-mono text-slate-300 uppercase tracking-wider">Skills</div>
+                            </div>
+                            <div class="rounded-xl liquid-pill py-2.5 px-2">
+                                <div class="font-display font-bold text-base text-white">06</div>
+                                <div class="text-[10px] font-mono text-slate-300 uppercase tracking-wider">Creative
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+         SECTION 01: FEATURED PROJECTS (5 Interactive 3D Liquid Glass Bento Cards)
+         ====================================================================== -->
+        <section id="projects" aria-labelledby="projects-heading" class="space-y-7">
+            <div class="reveal-wrap flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                <div class="space-y-1.5">
+                    <p class="font-mono text-xs uppercase tracking-[0.2em] theme-text-accent">01 // Selected Work</p>
+                    <h2 id="projects-heading"
+                        class="font-display font-bold text-2xl sm:text-3xl tracking-tight text-white">
+                        Featured Projects
+                    </h2>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-1.5" role="tablist"
+                    aria-label="Filter projects by category">
+                    <button type="button" onclick="filterProjects('all', this)"
+                        class="filter-pill active px-3 py-1.5 rounded-lg liquid-pill font-mono text-xs text-white cursor-pointer">
+                        All (5)
+                    </button>
+                    <button type="button" onclick="filterProjects('ai', this)"
+                        class="filter-pill px-3 py-1.5 rounded-lg liquid-pill font-mono text-xs text-slate-300 hover:text-white cursor-pointer">
+                        AI &amp; ML
+                    </button>
+                    <button type="button" onclick="filterProjects('systems', this)"
+                        class="filter-pill px-3 py-1.5 rounded-lg liquid-pill font-mono text-xs text-slate-300 hover:text-white cursor-pointer">
+                        Systems
+                    </button>
+                    <button type="button" onclick="filterProjects('design', this)"
+                        class="filter-pill px-3 py-1.5 rounded-lg liquid-pill font-mono text-xs text-slate-300 hover:text-white cursor-pointer">
+                        Design
+                    </button>
+                </div>
+            </div>
+
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-12 gap-5">
+                <!-- Project 1: REALIZE AI -->
+                <div class="reveal-wrap project-card-wrap md:col-span-7" data-category="ai" style="--stagger: 40ms;">
+                    <article onclick="openProjectModal('realize')" class="bento-card p-6 sm:p-7 cursor-pointer group">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+
+                        <div class="bento-card-content flex flex-col justify-between gap-6">
+                            <div class="flex items-start justify-between gap-4">
+                                <div class="w-11 h-11 rounded-xl theme-icon-box flex items-center justify-center">
+                                    <i data-lucide="message-square-heart" class="w-5 h-5"></i>
+                                </div>
+                                <span
+                                    class="px-2.5 py-1 rounded-full liquid-pill font-mono text-[11px] text-slate-200">01
+                                    // AI
+                                    Chatbot</span>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-2">
+                                    <h3 class="font-display font-bold text-xl sm:text-2xl text-white">REALIZE AI</h3>
+                                    <i data-lucide="arrow-up-right"
+                                        class="w-4 h-4 text-slate-300 group-hover:text-white transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+                                </div>
+                                <p class="text-sm sm:text-base text-slate-200/90 leading-relaxed">
+                                    AI-powered stress relief chatbot engineered to deliver empathetic conversational
+                                    support, guided
+                                    mindfulness prompts, and intelligent emotional check-ins.
+                                </p>
+                            </div>
+
+                            <div class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] text-slate-200">
+                                <span class="px-2.5 py-1 rounded-md liquid-pill">Artificial Intelligence</span>
+                                <span class="px-2.5 py-1 rounded-md liquid-pill">Python</span>
+                                <span class="px-2.5 py-1 rounded-md liquid-pill">Conversational UX</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Project 2: ZENOVA -->
+                <div class="reveal-wrap project-card-wrap md:col-span-5" data-category="ai design"
+                    style="--stagger: 90ms;">
+                    <article onclick="openProjectModal('zenova')" class="bento-card p-6 sm:p-7 cursor-pointer group">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+
+                        <div class="bento-card-content flex flex-col justify-between gap-6">
+                            <div class="flex items-start justify-between gap-4">
+                                <div class="w-11 h-11 rounded-xl theme-icon-box flex items-center justify-center">
+                                    <i data-lucide="sparkles" class="w-5 h-5"></i>
+                                </div>
+                                <span
+                                    class="px-2.5 py-1 rounded-full liquid-pill font-mono text-[11px] text-slate-200">02
+                                    // Wellness
+                                    AI</span>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-2">
+                                    <h3 class="font-display font-bold text-xl text-white">ZENOVA</h3>
+                                    <i data-lucide="arrow-up-right"
+                                        class="w-4 h-4 text-slate-300 group-hover:text-white transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+                                </div>
+                                <p class="text-sm text-slate-200/90 leading-relaxed">
+                                    AI-based relaxation and wellness platform combining adaptive calm sessions, ambient
+                                    focus
+                                    environments, and personalized mental reset routines.
+                                </p>
+                            </div>
+
+                            <div class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] text-slate-200">
+                                <span class="px-2.5 py-1 rounded-md liquid-pill">AI Wellness</span>
+                                <span class="px-2.5 py-1 rounded-md liquid-pill">React</span>
+                                <span class="px-2.5 py-1 rounded-md liquid-pill">UI/UX Design</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Project 3: ORBITAL GUARDIAN -->
+                <div class="reveal-wrap project-card-wrap md:col-span-4" data-category="ai systems"
+                    style="--stagger: 140ms;">
+                    <article onclick="openProjectModal('orbital')" class="bento-card p-6 cursor-pointer group">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+
+                        <div class="bento-card-content flex flex-col justify-between gap-5">
+                            <div class="flex items-start justify-between gap-4">
+                                <div class="w-10 h-10 rounded-xl theme-icon-box flex items-center justify-center">
+                                    <i data-lucide="satellite" class="w-5 h-5"></i>
+                                </div>
+                                <span
+                                    class="px-2.5 py-1 rounded-full liquid-pill font-mono text-[11px] text-slate-200">03
+                                    //
+                                    Telemetry</span>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-2">
+                                    <h3 class="font-display font-bold text-lg text-white">ORBITAL GUARDIAN</h3>
+                                    <i data-lucide="arrow-up-right"
+                                        class="w-4 h-4 text-slate-300 group-hover:text-white transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+                                </div>
+                                <p class="text-sm text-slate-200/90 leading-relaxed">
+                                    AI-powered satellite health monitoring dashboard for real-time telemetry analytics,
+                                    anomaly detection,
+                                    and orbital subsystem diagnostics.
+                                </p>
+                            </div>
+
+                            <div class="flex flex-wrap gap-1.5 pt-1 font-mono text-[11px] text-slate-200">
+                                <span class="px-2 py-1 rounded-md liquid-pill">Data Analytics</span>
+                                <span class="px-2 py-1 rounded-md liquid-pill">Pandas</span>
+                                <span class="px-2 py-1 rounded-md liquid-pill">ML</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Project 4: ATTENDAI -->
+                <div class="reveal-wrap project-card-wrap md:col-span-4" data-category="ai systems"
+                    style="--stagger: 190ms;">
+                    <article onclick="openProjectModal('attendai')" class="bento-card p-6 cursor-pointer group">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+
+                        <div class="bento-card-content flex flex-col justify-between gap-5">
+                            <div class="flex items-start justify-between gap-4">
+                                <div class="w-10 h-10 rounded-xl theme-icon-box flex items-center justify-center">
+                                    <i data-lucide="scan-face" class="w-5 h-5"></i>
+                                </div>
+                                <span
+                                    class="px-2.5 py-1 rounded-full liquid-pill font-mono text-[11px] text-slate-200">04
+                                    // Vision
+                                    AI</span>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-2">
+                                    <h3 class="font-display font-bold text-lg text-white">ATTENDAI</h3>
+                                    <i data-lucide="arrow-up-right"
+                                        class="w-4 h-4 text-slate-300 group-hover:text-white transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+                                </div>
+                                <p class="text-sm text-slate-200/90 leading-relaxed">
+                                    AI-powered attendance verification system automating identity recognition, live
+                                    check-in validation,
+                                    and structured attendance logging.
+                                </p>
+                            </div>
+
+                            <div class="flex flex-wrap gap-1.5 pt-1 font-mono text-[11px] text-slate-200">
+                                <span class="px-2 py-1 rounded-md liquid-pill">Machine Learning</span>
+                                <span class="px-2 py-1 rounded-md liquid-pill">Python</span>
+                                <span class="px-2 py-1 rounded-md liquid-pill">Firebase</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Project 5: PERSONAL PORTFOLIO -->
+                <div class="reveal-wrap project-card-wrap md:col-span-4" data-category="design"
+                    style="--stagger: 240ms;">
+                    <article onclick="openProjectModal('portfolio')" class="bento-card p-6 cursor-pointer group">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+
+                        <div class="bento-card-content flex flex-col justify-between gap-5">
+                            <div class="flex items-start justify-between gap-4">
+                                <div class="w-10 h-10 rounded-xl theme-icon-box flex items-center justify-center">
+                                    <i data-lucide="layers" class="w-5 h-5"></i>
+                                </div>
+                                <span
+                                    class="px-2.5 py-1 rounded-full liquid-pill font-mono text-[11px] text-slate-200">05
+                                    // Spatial
+                                    UI</span>
+                            </div>
+
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-2">
+                                    <h3 class="font-display font-bold text-lg text-white">PERSONAL PORTFOLIO</h3>
+                                    <i data-lucide="arrow-up-right"
+                                        class="w-4 h-4 text-slate-300 group-hover:text-white transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+                                </div>
+                                <p class="text-sm text-slate-200/90 leading-relaxed">
+                                    2026 Liquid Glass &amp; spatial 3D portfolio system crafted with kinetic typography,
+                                    spring-damped
+                                    tilt physics, and instant dark-mode themes.
+                                </p>
+                            </div>
+
+                            <div class="flex flex-wrap gap-1.5 pt-1 font-mono text-[11px] text-slate-200">
+                                <span class="px-2 py-1 rounded-md liquid-pill">HTML / CSS / JS</span>
+                                <span class="px-2 py-1 rounded-md liquid-pill">Liquid Glass</span>
+                                <span class="px-2 py-1 rounded-md liquid-pill">Spatial 3D</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+         SECTION 02: SKILLS & CAPABILITIES (5 Bento Cards)
+         ====================================================================== -->
+        <section id="skills" aria-labelledby="skills-heading" class="space-y-7">
+            <div class="reveal-wrap space-y-1.5">
+                <p class="font-mono text-xs uppercase tracking-[0.2em] theme-text-accent">02 // Capabilities</p>
+                <h2 id="skills-heading" class="font-display font-bold text-2xl sm:text-3xl tracking-tight text-white">
+                    Technical &amp; Creative Stack
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-5">
+                <!-- 1) Programming -->
+                <div class="reveal-wrap md:col-span-4" style="--stagger: 40ms;">
+                    <div class="bento-card p-6">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+                        <div class="bento-card-content space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg theme-icon-box flex items-center justify-center">
+                                    <i data-lucide="terminal" class="w-4 h-4"></i>
+                                </div>
+                                <h3 class="font-display font-bold text-base text-white">Programming</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-2 font-mono text-xs text-slate-100">
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">Python</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">Java</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">C</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2) Frontend -->
+                <div class="reveal-wrap md:col-span-4" style="--stagger: 90ms;">
+                    <div class="bento-card p-6">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+                        <div class="bento-card-content space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg theme-icon-box flex items-center justify-center">
+                                    <i data-lucide="code-2" class="w-4 h-4"></i>
+                                </div>
+                                <h3 class="font-display font-bold text-base text-white">Frontend</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-2 font-mono text-xs text-slate-100">
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">HTML</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">CSS</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">JavaScript</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">React</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3) AI & Data -->
+                <div class="reveal-wrap md:col-span-4" style="--stagger: 140ms;">
+                    <div class="bento-card p-6">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+                        <div class="bento-card-content space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg theme-icon-box flex items-center justify-center">
+                                    <i data-lucide="brain-circuit" class="w-4 h-4"></i>
+                                </div>
+                                <h3 class="font-display font-bold text-base text-white">AI &amp; Data</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-2 font-mono text-xs text-slate-100">
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">Artificial Intelligence</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">Machine Learning</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">Data Analytics</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">Pandas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4) Tools -->
+                <div class="reveal-wrap md:col-span-6" style="--stagger: 190ms;">
+                    <div class="bento-card p-6">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+                        <div class="bento-card-content space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg theme-icon-box flex items-center justify-center">
+                                    <i data-lucide="wrench" class="w-4 h-4"></i>
+                                </div>
+                                <h3 class="font-display font-bold text-base text-white">Tools</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-2 font-mono text-xs text-slate-100">
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">VS Code</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">Git</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">GitHub</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5) Creative -->
+                <div class="reveal-wrap md:col-span-6" style="--stagger: 240ms;">
+                    <div class="bento-card p-6">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+                        <div class="bento-card-content space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg theme-icon-box flex items-center justify-center">
+                                    <i data-lucide="pen-tool" class="w-4 h-4"></i>
+                                </div>
+                                <h3 class="font-display font-bold text-base text-white">Creative</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-2 font-mono text-xs text-slate-100">
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">3D Design</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">UI/UX Design</span>
+                                <span class="px-3 py-1.5 rounded-lg liquid-pill">Video Editing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+         SECTION 03: CREATIVE CATEGORIES (6 Bento Cards, 3D Models Featured First)
+         ====================================================================== -->
+        <section id="creative" aria-labelledby="creative-heading" class="space-y-7">
+            <div class="reveal-wrap space-y-1.5">
+                <p class="font-mono text-xs uppercase tracking-[0.2em] theme-text-accent">03 // Multidisciplinary Studio
+                </p>
+                <h2 id="creative-heading" class="font-display font-bold text-2xl sm:text-3xl tracking-tight text-white">
+                    Creative Categories
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- 1) 3D Models (Highlighted Studio Card, Clickable for Modal Preview) -->
+                <div class="reveal-wrap" style="--stagger: 40ms;">
+                    <article onclick="openProjectModal('models3d')"
+                        class="bento-card p-5 flex items-center gap-4 cursor-pointer group">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+                        <div class="bento-card-content flex items-center justify-between gap-3 w-full">
+                            <div class="flex items-center gap-4 min-w-0">
+                                <div
+                                    class="w-11 h-11 rounded-xl theme-icon-box flex items-center justify-center shrink-0">
+                                    <i data-lucide="box" class="w-5 h-5"></i>
+                                </div>
+                                <div class="min-w-0">
+                                    <div class="flex items-center gap-2">
+                                        <h3 class="font-display font-bold text-base text-white">3D Models</h3>
+                                        <span
+                                            class="px-1.5 py-0.5 rounded theme-badge font-mono text-[9px] uppercase tracking-wider">Studio</span>
+                                    </div>
+                                    <p class="text-xs text-slate-300 mt-0.5">Spatial geometry &amp; rendered scenes</p>
+                                </div>
+                            </div>
+                            <i data-lucide="arrow-up-right"
+                                class="w-4 h-4 text-slate-400 group-hover:text-white shrink-0 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 2) Product Design -->
+                <div class="reveal-wrap" style="--stagger: 80ms;">
+                    <div class="bento-card p-5 flex items-center gap-4">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+                        <div class="bento-card-content flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl theme-icon-box flex items-center justify-center shrink-0">
+                                <i data-lucide="compass" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-base text-white">Product Design</h3>
+                                <p class="text-xs text-slate-300 mt-0.5">Industrial &amp; digital product concepts</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3) UI/UX Design -->
+                <div class="reveal-wrap" style="--stagger: 120ms;">
+                    <div class="bento-card p-5 flex items-center gap-4">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+                        <div class="bento-card-content flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl theme-icon-box flex items-center justify-center shrink-0">
+                                <i data-lucide="layout-template" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-base text-white">UI/UX Design</h3>
+                                <p class="text-xs text-slate-300 mt-0.5">Liquid Glass interfaces &amp; design systems
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4) Creative Posters -->
+                <div class="reveal-wrap" style="--stagger: 160ms;">
+                    <div class="bento-card p-5 flex items-center gap-4">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+                        <div class="bento-card-content flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl theme-icon-box flex items-center justify-center shrink-0">
+                                <i data-lucide="frame" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-base text-white">Creative Posters</h3>
+                                <p class="text-xs text-slate-300 mt-0.5">Bold typography &amp; visual compositions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5) Digital Artwork -->
+                <div class="reveal-wrap" style="--stagger: 200ms;">
+                    <div class="bento-card p-5 flex items-center gap-4">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+                        <div class="bento-card-content flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl theme-icon-box flex items-center justify-center shrink-0">
+                                <i data-lucide="palette" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-base text-white">Digital Artwork</h3>
+                                <p class="text-xs text-slate-300 mt-0.5">Procedural shaders &amp; atmospheric visuals
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6) Video Editing -->
+                <div class="reveal-wrap" style="--stagger: 240ms;">
+                    <div class="bento-card p-5 flex items-center gap-4">
+                        <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                        <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                        <div class="liquid-rim-layer" aria-hidden="true"></div>
+                        <div class="bento-card-content flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl theme-icon-box flex items-center justify-center shrink-0">
+                                <i data-lucide="film" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-base text-white">Video Editing</h3>
+                                <p class="text-xs text-slate-300 mt-0.5">Rhythmic motion cuts &amp; visual storytelling
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+         SECTION 04: LAST / FOOTER SECTION (Contact, Primary Command Palette & Attribution)
+         ====================================================================== -->
+        <footer id="contact" aria-labelledby="contact-heading" class="reveal-wrap pt-4 space-y-4">
+            <div class="bento-card p-7 sm:p-10">
+                <div class="liquid-glass-card liquid-glass-layer" aria-hidden="true"></div>
+                <div class="liquid-spotlight-layer" aria-hidden="true"></div>
+                <div class="liquid-rim-layer" aria-hidden="true"></div>
+
+                <div class="bento-card-content flex flex-col gap-7 w-full">
+                    <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 w-full">
+                        <div class="space-y-2 max-w-lg">
+                            <p class="font-mono text-xs uppercase tracking-[0.2em] theme-text-accent">04 // Last Page
+                                &middot; Connect
+                            </p>
+                            <h2 id="contact-heading" class="font-display font-bold text-2xl sm:text-3xl text-white">
+                                Let&rsquo;s build something intelligent.
+                            </h2>
+                            <p class="text-sm text-slate-200/90 leading-relaxed">
+                                Sri Ram R &mdash; AI &amp; Data Science Student &middot; Aspiring Software Developer
+                                &middot; AI
+                                Enthusiast &middot; Creative Technology Designer.
+                            </p>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-3">
+                            <button type="button" onclick="copyEmail()"
+                                class="magnetic-btn theme-btn-primary inline-flex items-center gap-2 px-5 py-3 rounded-xl font-display font-bold text-sm cursor-pointer">
+                                <i data-lucide="copy" class="w-4 h-4"></i>
+                                <span id="copyEmailText">Copy Email</span>
+                            </button>
+
+                            <!-- Primary Command Palette Trigger in Footer -->
+                            <button type="button" onclick="openCommandPalette()"
+                                class="magnetic-btn inline-flex items-center gap-2.5 px-4 py-3 rounded-xl liquid-pill text-slate-100 hover:text-white font-mono text-xs cursor-pointer">
+                                <i data-lucide="command" class="w-3.5 h-3.5 theme-text-accent"></i>
+                                <span>Command Palette</span>
+                                <kbd
+                                    class="px-1.5 py-0.5 rounded bg-white/[0.10] border border-white/20 text-[10px] text-slate-200">&#8984;K</kbd>
+                            </button>
+
+                            <a href="#top"
+                                class="magnetic-btn inline-flex items-center gap-2 px-4 py-3 rounded-xl liquid-pill text-slate-100 hover:text-white font-mono text-xs">
+                                <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+                                <span>Top</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Website Creator Attribution Bar -->
+                    <div
+                        class="pt-5 border-t border-white/[0.14] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs font-mono text-slate-300">
+                        <div class="inline-flex items-center gap-2.5">
+                            <span
+                                class="w-6 h-6 rounded-lg theme-monogram font-display font-extrabold text-[10px] flex items-center justify-center">SR</span>
+                            <span>Website Creator &middot; <strong class="text-white font-semibold">Sri Ram R
+                                    (SR)</strong></span>
+                        </div>
+                        <span class="text-slate-400">2026 Liquid Glass Architecture &middot; Spatial 3D &amp; AI
+                            Systems</span>
+                    </div>
+                </div>
+            </div>
+
+            <input type="text" id="hiddenEmailInput" value="sriram.r@example.com" class="sr-only" readonly
+                aria-hidden="true" />
+        </footer>
+    </main>
+
+    <!-- ========================================================================
+       MINIMAX (MINIMIZE / MAXIMIZE) FLOATING LIQUID GLASS BAR & COLOUR OPTION BAR
+       ======================================================================== -->
+    <div id="dock-wrapper"
+        class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 flex flex-col items-center gap-2 max-w-[calc(100vw-16px)]">
+        <!-- Click-to-Open Liquid Glass Colour Option Bar -->
+        <div id="colourOptionBar" role="region" aria-label="Theme Colour Option Bar"
+            class="colour-option-bar is-closed px-2.5 py-2 rounded-2xl flex flex-wrap items-center justify-center gap-1.5">
+            <button id="chip-gold" type="button" onclick="applyPresetTheme('gold')"
+                class="colour-chip is-active inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-[11px] font-mono text-slate-200 cursor-pointer">
+                <span class="w-2.5 h-2.5 rounded-full border border-white/40"
+                    style="background: linear-gradient(135deg, #050507 35%, #F59E0B 100%);"></span>
+                <span>Cyber Gold</span>
+            </button>
+
+            <button id="chip-black-sapphire" type="button" onclick="applyPresetTheme('black-sapphire')"
+                class="colour-chip inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-[11px] font-mono text-slate-200 cursor-pointer">
+                <span class="w-2.5 h-2.5 rounded-full border border-white/40"
+                    style="background: linear-gradient(135deg, #03050A 40%, #0F2859 55%, #38BDF8 100%);"></span>
+                <span>Black &amp; Sapphire</span>
+            </button>
+
+            <button id="chip-sapphire" type="button" onclick="applyPresetTheme('sapphire')"
+                class="colour-chip inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-[11px] font-mono text-slate-200 cursor-pointer">
+                <span class="w-2.5 h-2.5 rounded-full border border-white/40"
+                    style="background: linear-gradient(135deg, #0F2859 35%, #38BDF8 100%);"></span>
+                <span>Deep Sapphire</span>
+            </button>
+
+            <button id="chip-graphite" type="button" onclick="applyPresetTheme('graphite')"
+                class="colour-chip inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-[11px] font-mono text-slate-200 cursor-pointer">
+                <span class="w-2.5 h-2.5 rounded-full border border-white/40"
+                    style="background: linear-gradient(135deg, #08080A 40%, #CBD5E1 100%);"></span>
+                <span>Matte Graphite</span>
+            </button>
+
+            <label id="chip-custom" for="nativeColorPicker"
+                class="colour-chip inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-[11px] font-mono text-slate-200 cursor-pointer">
+                <span class="w-2.5 h-2.5 rounded-full border border-white/40"
+                    style="background: conic-gradient(from 0deg, #F59E0B, #38BDF8, #1D4ED8, #10B981, #F59E0B);"></span>
+                <span>Custom</span>
+                <input type="color" id="nativeColorPicker" value="#38BDF8" oninput="applyCustomHex(this.value)"
+                    aria-label="Choose custom accent colour" class="sr-only" />
+            </label>
+        </div>
+
+        <!-- 1. MINIMIZED DEFAULT STATE (SR Monogram + Glowing Theme Dot + Open Bar) -->
+        <button id="dockMinimizedPill" type="button" onclick="maximizeDock(event)" aria-expanded="false"
+            aria-controls="floating-dock" aria-label="Open Floating Liquid Glass Bar"
+            class="minimax-pill-btn liquid-dock is-active-state inline-flex items-center gap-2 px-3.5 py-2 text-[11px] font-mono text-slate-100 cursor-pointer">
+            <span
+                class="w-2 h-2 rounded-full theme-bg-accent shadow-[0_0_8px_rgba(var(--accent-rgb),0.9)] shrink-0"></span>
+            <span class="font-display font-extrabold text-xs tracking-tight text-white">SR</span>
+            <span class="h-3 w-px bg-white/20" aria-hidden="true"></span>
+            <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5 theme-text-accent"></i>
+            <span>Open Bar</span>
+        </button>
+
+        <!-- 2. MAXIMIZED FLOATING DOCK (#floating-dock) -->
+        <nav id="floating-dock" aria-label="Floating Navigation & Colour Dock"
+            class="liquid-dock is-hidden-state px-2.5 py-1.5 flex items-center gap-1 whitespace-nowrap">
+            <a href="#top"
+                class="px-2 py-1 rounded-full text-[11px] font-mono text-slate-200 hover:text-white hover:bg-white/[0.12] transition-colors">
+                Top
+            </a>
+            <a href="#projects"
+                class="px-2 py-1 rounded-full text-[11px] font-mono text-slate-200 hover:text-white hover:bg-white/[0.12] transition-colors">
+                Projects
+            </a>
+            <a href="#skills"
+                class="px-2 py-1 rounded-full text-[11px] font-mono text-slate-200 hover:text-white hover:bg-white/[0.12] transition-colors">
+                Skills
+            </a>
+            <a href="#creative"
+                class="hidden sm:inline-block px-2 py-1 rounded-full text-[11px] font-mono text-slate-200 hover:text-white hover:bg-white/[0.12] transition-colors">
+                Creative
+            </a>
+            <a href="#contact"
+                class="px-2 py-1 rounded-full text-[11px] font-mono text-slate-200 hover:text-white hover:bg-white/[0.12] transition-colors">
+                Contact
+            </a>
+
+            <span class="h-3 w-px bg-white/20 mx-0.5 shrink-0" aria-hidden="true"></span>
+
+            <!-- Click-to-Open Colours Button -->
+            <button id="colourBarToggleBtn" type="button" onclick="toggleColourOptionBar(event)" aria-expanded="false"
+                aria-controls="colourOptionBar"
+                class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-mono text-slate-100 hover:text-white hover:bg-white/[0.14] transition-colors cursor-pointer">
+                <span id="dockActiveDot"
+                    class="w-2.5 h-2.5 rounded-full theme-bg-accent border border-white/50 shrink-0"></span>
+                <span>Colours</span>
+            </button>
+
+            <span class="h-3 w-px bg-white/20 mx-0.5 shrink-0" aria-hidden="true"></span>
+
+            <!-- Command Palette Button -->
+            <button type="button" onclick="openCommandPalette()" aria-label="Open Command Palette"
+                class="inline-flex items-center gap-1 px-2 py-1 rounded-full text-[11px] font-mono text-slate-100 hover:text-white hover:bg-white/[0.14] transition-colors cursor-pointer">
+                <i data-lucide="search" class="w-3 h-3 theme-text-accent"></i>
+                <span>&#8984;K</span>
+            </button>
+
+            <span class="h-3 w-px bg-white/20 mx-0.5 shrink-0" aria-hidden="true"></span>
+
+            <!-- Dedicated Minimize (-) Button -->
+            <button type="button" onclick="minimizeDock(event)" aria-label="Minimize Bar" title="Minimize Bar"
+                class="inline-flex items-center justify-center w-6 h-6 rounded-full text-slate-200 hover:text-white hover:bg-white/[0.16] transition-colors cursor-pointer">
+                <i data-lucide="minus" class="w-3.5 h-3.5"></i>
+            </button>
+        </nav>
+    </div>
+
+    <!-- ========================================================================
+       PROJECT & CREATIVE STUDIO DETAIL MODAL
+       ======================================================================== -->
+    <div id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"
+        class="spring-backdrop fixed inset-0 z-50 hidden items-center justify-center p-4"
+        onclick="closeModalOnBackdrop(event, 'projectModal')">
+        <div class="spring-dialog max-w-xl w-full p-6 sm:p-8 space-y-6">
+            <div class="flex items-start justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                    <div id="modalIconWrap"
+                        class="w-11 h-11 rounded-xl theme-icon-box flex items-center justify-center"></div>
+                    <div>
+                        <p id="modalCategory" class="font-mono text-[11px] uppercase tracking-widest theme-text-accent">
+                        </p>
+                        <h3 id="modalTitle" class="font-display font-bold text-xl sm:text-2xl text-white mt-0.5"></h3>
+                    </div>
+                </div>
+                <button type="button" onclick="closeProjectModal()" aria-label="Close modal"
+                    class="w-9 h-9 rounded-lg liquid-pill flex items-center justify-center text-slate-300 hover:text-white cursor-pointer">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+            <p id="modalDesc" class="text-sm sm:text-base text-slate-200/90 leading-relaxed"></p>
+
+            <div class="space-y-2.5">
+                <p class="font-mono text-xs uppercase tracking-wider text-slate-300">Key Architecture &amp; Highlights
+                </p>
+                <ul id="modalHighlights" class="space-y-2 text-sm text-slate-200"></ul>
+            </div>
+
+            <div id="modalTags" class="flex flex-wrap gap-2 pt-2 border-t border-white/[0.14] font-mono text-xs"></div>
+        </div>
+    </div>
+
+    <!-- ========================================================================
+       COMMAND PALETTE (Cmd/Ctrl + K)
+       ======================================================================== -->
+    <div id="commandPalette" role="dialog" aria-modal="true" aria-label="Command Palette"
+        class="spring-backdrop fixed inset-0 z-50 hidden items-start justify-center pt-[14vh] p-4"
+        onclick="closeModalOnBackdrop(event, 'commandPalette')">
+        <div class="spring-dialog max-w-lg w-full overflow-hidden">
+            <div class="flex items-center gap-3 px-4 py-3.5 border-b border-white/15">
+                <i data-lucide="search" class="w-4 h-4 theme-text-accent shrink-0"></i>
+                <input type="text" id="cmdSearchInput" oninput="renderCommandItems(this.value)"
+                    onkeydown="handleCommandInputKeydown(event)"
+                    placeholder="Search footer, 3D Models, themes, projects, or copy email..."
+                    class="w-full bg-transparent text-sm text-white placeholder-slate-400 focus:outline-none font-sans" />
+                <kbd
+                    class="px-1.5 py-0.5 rounded bg-white/[0.08] border border-white/20 font-mono text-[10px] text-slate-300">ESC</kbd>
+            </div>
+            <div id="cmdResultsList" role="listbox" class="max-h-72 overflow-y-auto p-2 space-y-1"></div>
+        </div>
+    </div>
+
+    <!-- Clipboard Toast -->
+    <div id="copyToast" role="status" aria-live="polite"
+        class="fixed top-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-2.5 rounded-xl liquid-dock text-xs font-mono text-white">
+        <span class="w-2 h-2 rounded-full theme-bg-accent"></span>
+        <span>Email copied to clipboard (sriram.r@example.com)</span>
+    </div>
+
+    <!-- ========================================================================
+       RUNTIME SCRIPT: THEME ENGINE, MINIMAX DOCK, 60FPS 3D SPRING TILT & COMMANDS
+       ======================================================================== -->
+    <script>
+        (function () {
+            var STORAGE_KEY = 'sr_portfolio_theme_v8';
+            var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var isTouchDevice = (window.matchMedia && window.matchMedia('(pointer: coarse)').matches) || ('ontouchstart' in window);
+            var isNativeColorPickerOpen = false;
+
+            function refreshIcons() {
+                if (window.lucide && typeof window.lucide.createIcons === 'function') {
+                    window.lucide.createIcons();
+                }
+            }
+            refreshIcons();
+
+            function safeGetStorage(key) {
+                try { return window.localStorage.getItem(key); } catch (e) { return null; }
+            }
+
+            function safeSetStorage(key, val) {
+                try { window.localStorage.setItem(key, val); } catch (e) { }
+            }
+
+            function setBodyScrollLock(locked) {
+                if (!document.body) return;
+                if (locked) {
+                    var scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
+                    document.body.style.paddingRight = scrollbarWidth > 0 ? scrollbarWidth + 'px' : '';
+                    document.body.style.overflow = 'hidden';
+                } else {
+                    document.body.style.overflow = '';
+                    document.body.style.paddingRight = '';
+                }
+            }
+
+            /* ======================================================================
+               PROJECT & STUDIO MODAL DATA
+               ====================================================================== */
+            var projectsData = {
+                realize: {
+                    title: 'REALIZE AI',
+                    category: '01 // AI-Powered Stress Relief Chatbot',
+                    icon: 'message-square-heart',
+                    desc: 'An empathetic conversational AI assistant crafted to help users decompress, process daily stress, and follow guided mental clarity exercises.',
+                    highlights: [
+                        'Context-aware conversational responses tailored for calm, supportive dialogue.',
+                        'Guided breathing and structured cognitive reframing prompts.',
+                        'Lightweight, distraction-free dark interface built for emotional focus.'
+                    ],
+                    tags: ['Artificial Intelligence', 'Python', 'NLP', 'UI/UX Design']
+                },
+                zenova: {
+                    title: 'ZENOVA',
+                    category: '02 // AI-Based Relaxation & Wellness Platform',
+                    icon: 'sparkles',
+                    desc: 'A holistic digital wellness platform blending AI-guided relaxation routines with serene audiovisual focus states.',
+                    highlights: [
+                        'Personalized relaxation flows adapted to user mood and session duration.',
+                        'Minimalist visual rhythm designed to reduce cognitive overload.',
+                        'Modular web architecture built for smooth cross-device sessions.'
+                    ],
+                    tags: ['Artificial Intelligence', 'React', 'HTML/CSS/JS', 'Product Design']
+                },
+                orbital: {
+                    title: 'ORBITAL GUARDIAN',
+                    category: '03 // AI-Powered Satellite Health Monitoring Dashboard',
+                    icon: 'satellite',
+                    desc: 'An intelligent telemetry and diagnostics dashboard built to monitor orbital subsystem health and surface early anomaly alerts.',
+                    highlights: [
+                        'Real-time visualization of power, thermal, and attitude telemetry streams.',
+                        'Data analytics pipeline leveraging Python and Pandas for anomaly scoring.',
+                        'High-contrast command-center layout engineered for rapid operator clarity.'
+                    ],
+                    tags: ['Data Analytics', 'Machine Learning', 'Python', 'Pandas']
+                },
+                attendai: {
+                    title: 'ATTENDAI',
+                    category: '04 // AI-Powered Attendance Verification System',
+                    icon: 'scan-face',
+                    desc: 'An automated attendance verification system utilizing AI-driven identity validation to eliminate manual roll-call friction.',
+                    highlights: [
+                        'Fast, reliable identity verification pipeline with real-time status feedback.',
+                        'Cloud-backed attendance records synced cleanly via Firebase.',
+                        'Designed for seamless deployment in classrooms and team environments.'
+                    ],
+                    tags: ['Machine Learning', 'Python', 'Firebase', 'Data Analytics']
+                },
+                portfolio: {
+                    title: 'PERSONAL PORTFOLIO',
+                    category: '05 // 2026 Liquid Glass & Spatial 3D Portfolio System',
+                    icon: 'layers',
+                    desc: '2026 Liquid Glass & spatial 3D portfolio system crafted with kinetic typography, spring-damped tilt physics, and instant dark-mode themes.',
+                    highlights: [
+                        'Zero-flicker decoupled Liquid Glass optical surfaces with cursor specular reflections.',
+                        'Minimax floating bottom bar with click-to-open Colour Option Bar and custom hex wheel.',
+                        'Keyboard-first Command Palette (Cmd/Ctrl + K) for instant navigation to any section.'
+                    ],
+                    tags: ['HTML', 'CSS', 'JavaScript', 'Spatial 3D']
+                },
+                models3d: {
+                    title: '3D MODELS',
+                    category: 'Creative Category // Spatial Geometry & Rendered Scenes',
+                    icon: 'box',
+                    desc: 'Spatial geometry & rendered scenes — hard-surface product concepts, lighting studies, and procedural compositions crafted by Sri Ram R (SR).',
+                    highlights: [
+                        'Spatial geometry modeling with clean topology and studio lighting setups.',
+                        'Product visualization concepts, stylized shaders, and high-contrast rendered scenes.',
+                        'Integrated alongside Product Design, UI/UX Design, Creative Posters, Digital Artwork, and Video Editing.'
+                    ],
+                    tags: ['3D Design', 'Spatial Geometry', 'Rendered Scenes', 'Product Design']
+                }
+            };
+
+            /* ======================================================================
+               THEME ENGINE (Cyber Gold, Black & Sapphire, Deep Sapphire, Matte Graphite, Custom)
+               ====================================================================== */
+            var THEMES = {
+                gold: {
+                    name: 'Cyber Gold',
+                    bg: '#050507',
+                    bgGrad: 'radial-gradient(circle at 20% 20%, #1C1406 0%, #050507 68%)',
+                    fg: '#F8FAFC',
+                    accent: '#F59E0B',
+                    accent2: '#FBBF24',
+                    rgb: '245, 158, 11',
+                    rgb2: '251, 191, 36',
+                    btnFg: '#050507'
+                },
+                'black-sapphire': {
+                    name: 'Black & Sapphire',
+                    bg: '#03050A',
+                    bgGrad: 'radial-gradient(circle at 20% 20%, #0F2859 0%, #03050A 64%)',
+                    fg: '#F8FAFC',
+                    accent: '#38BDF8',
+                    accent2: '#1D4ED8',
+                    rgb: '56, 189, 248',
+                    rgb2: '29, 78, 216',
+                    btnFg: '#03050A'
+                },
+                sapphire: {
+                    name: 'Deep Sapphire',
+                    bg: '#050C1F',
+                    bgGrad: 'radial-gradient(circle at 20% 20%, #0F2859 0%, #050C1F 70%)',
+                    fg: '#F8FAFC',
+                    accent: '#38BDF8',
+                    accent2: '#2563EB',
+                    rgb: '56, 189, 248',
+                    rgb2: '37, 99, 235',
+                    btnFg: '#050C1F'
+                },
+                graphite: {
+                    name: 'Matte Graphite',
+                    bg: '#08080A',
+                    bgGrad: 'radial-gradient(circle at 20% 20%, #181B22 0%, #08080A 68%)',
+                    fg: '#F8FAFC',
+                    accent: '#CBD5E1',
+                    accent2: '#94A3B8',
+                    rgb: '203, 213, 225',
+                    rgb2: '148, 163, 184',
+                    btnFg: '#08080A'
+                }
+            };
+
+            function hexToRgbTuple(hex) {
+                var clean = String(hex || '').replace('#', '').trim();
+                if (clean.length !== 6) return '245, 158, 11';
+                var num = parseInt(clean, 16);
+                if (isNaN(num)) return '245, 158, 11';
+                return ((num >> 16) & 255) + ', ' + ((num >> 8) & 255) + ', ' + (num & 255);
+            }
+
+            function lightenHex(hex, amount) {
+                var clean = String(hex || '').replace('#', '').trim();
+                if (clean.length !== 6) return '#FBBF24';
+                var num = parseInt(clean, 16);
+                if (isNaN(num)) return '#FBBF24';
+                var r = Math.min(255, ((num >> 16) & 255) + amount);
+                var g = Math.min(255, ((num >> 8) & 255) + amount);
+                var b = Math.min(255, (num & 255) + amount);
+                return '#' + [r, g, b].map(function (v) { return v.toString(16).padStart(2, '0'); }).join('').toUpperCase();
+            }
+
+            function getContrastFg(hex) {
+                var clean = String(hex || '').replace('#', '').trim();
+                if (clean.length !== 6) return '#050507';
+                var num = parseInt(clean, 16);
+                if (isNaN(num)) return '#050507';
+                var lum = (0.299 * ((num >> 16) & 255) + 0.587 * ((num >> 8) & 255) + 0.114 * (num & 255)) / 255;
+                return lum > 0.54 ? '#050507' : '#F8FAFC';
+            }
+
+            function updateDockChipUI(activeKey) {
+                ['gold', 'black-sapphire', 'sapphire', 'graphite', 'custom'].forEach(function (key) {
+                    var chip = document.getElementById('chip-' + key);
+                    if (!chip) return;
+                    if (key === activeKey) {
+                        chip.classList.add('is-active');
+                    } else {
+                        chip.classList.remove('is-active');
+                    }
+                });
+            }
+
+            function applyThemeVariables(cfg, keyForAttr) {
+                var root = document.documentElement;
+                root.setAttribute('data-theme', keyForAttr);
+                root.style.backgroundColor = cfg.bg;
+                root.style.setProperty('--bg', cfg.bg);
+                root.style.setProperty('--bg-gradient', cfg.bgGrad);
+                root.style.setProperty('--fg', cfg.fg || '#F8FAFC');
+                root.style.setProperty('--accent', cfg.accent);
+                root.style.setProperty('--accent2', cfg.accent2);
+                root.style.setProperty('--accent-rgb', cfg.rgb);
+                root.style.setProperty('--accent2-rgb', cfg.rgb2);
+                root.style.setProperty('--btn-fg', cfg.btnFg || getContrastFg(cfg.accent));
+
+                var labelEl = document.getElementById('activeThemeLabel');
+                var pickerEl = document.getElementById('nativeColorPicker');
+                if (labelEl) labelEl.textContent = cfg.name;
+                if (pickerEl) pickerEl.value = cfg.accent;
+            }
+
+            window.applyPresetTheme = function (presetKey) {
+                var validKey = THEMES[presetKey] ? presetKey : 'gold';
+                applyThemeVariables(THEMES[validKey], validKey);
+                updateDockChipUI(validKey);
+                safeSetStorage(STORAGE_KEY, JSON.stringify({ type: 'preset', key: validKey }));
+            };
+
+            window.applyCustomHex = function (hexValue) {
+                var normalized = String(hexValue || '#38BDF8').toUpperCase();
+                var secondary = lightenHex(normalized, 28);
+                var tuple = hexToRgbTuple(normalized);
+                var cfg = {
+                    name: normalized,
+                    bg: '#03050A',
+                    bgGrad: 'radial-gradient(circle at 20% 20%, rgba(' + tuple + ', 0.28) 0%, #03050A 68%)',
+                    fg: '#F8FAFC',
+                    accent: normalized,
+                    accent2: secondary,
+                    rgb: tuple,
+                    rgb2: hexToRgbTuple(secondary),
+                    btnFg: getContrastFg(normalized)
+                };
+                applyThemeVariables(cfg, 'custom');
+                updateDockChipUI('custom');
+                safeSetStorage(STORAGE_KEY, JSON.stringify({ type: 'custom', hex: normalized }));
+            };
+
+            // Guard outside-click dismissal while native color picker dialog is active
+            var colorPickerInput = document.getElementById('nativeColorPicker');
+            if (colorPickerInput) {
+                colorPickerInput.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    isNativeColorPickerOpen = true;
+                });
+                colorPickerInput.addEventListener('change', function () {
+                    isNativeColorPickerOpen = false;
+                });
+                colorPickerInput.addEventListener('blur', function () {
+                    window.setTimeout(function () { isNativeColorPickerOpen = false; }, 180);
+                });
+            }
+
+            // Sync UI badges on initial load
+            (function syncInitialThemeUI() {
+                var raw = safeGetStorage(STORAGE_KEY);
+                if (!raw) {
+                    updateDockChipUI('gold');
+                    return;
+                }
+                try {
+                    var parsed = JSON.parse(raw);
+                    if (parsed && parsed.type === 'custom' && parsed.hex) {
+                        window.applyCustomHex(parsed.hex);
+                    } else if (parsed && parsed.key && THEMES[parsed.key]) {
+                        window.applyPresetTheme(parsed.key);
+                    } else {
+                        updateDockChipUI('gold');
+                    }
+                } catch (e) {
+                    updateDockChipUI('gold');
+                }
+            })();
+
+            /* ======================================================================
+               MINIMAX DOCK & CLICK-TO-OPEN COLOUR OPTION BAR
+               ====================================================================== */
+            window.maximizeDock = function (event) {
+                if (event && typeof event.stopPropagation === 'function') {
+                    event.stopPropagation();
+                }
+                var miniPill = document.getElementById('dockMinimizedPill');
+                var maxDock = document.getElementById('floating-dock');
+                if (!miniPill || !maxDock) return;
+
+                miniPill.classList.remove('is-active-state');
+                miniPill.classList.add('is-hidden-state');
+                miniPill.setAttribute('aria-expanded', 'true');
+
+                maxDock.classList.remove('is-hidden-state');
+                maxDock.classList.add('is-active-state');
+            };
+
+            window.minimizeDock = function (event) {
+                if (event && typeof event.stopPropagation === 'function') {
+                    event.stopPropagation();
+                }
+                window.closeColourOptionBar();
+                var miniPill = document.getElementById('dockMinimizedPill');
+                var maxDock = document.getElementById('floating-dock');
+                if (!miniPill || !maxDock) return;
+
+                maxDock.classList.remove('is-active-state');
+                maxDock.classList.add('is-hidden-state');
+
+                miniPill.classList.remove('is-hidden-state');
+                miniPill.classList.add('is-active-state');
+                miniPill.setAttribute('aria-expanded', 'false');
+            };
+
+            window.toggleColourOptionBar = function (event) {
+                if (event && typeof event.stopPropagation === 'function') {
+                    event.stopPropagation();
+                }
+                var maxDock = document.getElementById('floating-dock');
+                if (maxDock && maxDock.classList.contains('is-hidden-state')) {
+                    window.maximizeDock();
+                }
+                var bar = document.getElementById('colourOptionBar');
+                var btn = document.getElementById('colourBarToggleBtn');
+                if (!bar) return;
+
+                var willOpen = bar.classList.contains('is-closed');
+                if (willOpen) {
+                    bar.classList.remove('is-closed');
+                    bar.classList.add('is-open');
+                    if (btn) btn.setAttribute('aria-expanded', 'true');
+                } else {
+                    bar.classList.remove('is-open');
+                    bar.classList.add('is-closed');
+                    if (btn) btn.setAttribute('aria-expanded', 'false');
+                }
+            };
+
+            window.closeColourOptionBar = function () {
+                var bar = document.getElementById('colourOptionBar');
+                var btn = document.getElementById('colourBarToggleBtn');
+                if (!bar || bar.classList.contains('is-closed')) return;
+                bar.classList.remove('is-open');
+                bar.classList.add('is-closed');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            };
+
+            document.addEventListener('click', function (e) {
+                if (isNativeColorPickerOpen) return;
+                var wrapper = document.getElementById('dock-wrapper');
+                if (wrapper && !wrapper.contains(e.target)) {
+                    window.minimizeDock();
+                }
+            });
+
+            /* ======================================================================
+               TOP SCROLL PROGRESS BAR (60fps rAF)
+               ====================================================================== */
+            var scrollProgressEl = document.getElementById('scroll-progress');
+            var scrollTicking = false;
+
+            function updateScrollProgress() {
+                var scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+                var docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                var progress = docHeight > 0 ? Math.min(1, Math.max(0, scrollTop / docHeight)) : 0;
+
+                if (scrollProgressEl) {
+                    scrollProgressEl.style.transform = 'scaleX(' + progress + ') translateZ(0)';
+                }
+                scrollTicking = false;
+            }
+
+            window.addEventListener('scroll', function () {
+                if (!scrollTicking) {
+                    window.requestAnimationFrame(updateScrollProgress);
+                    scrollTicking = true;
+                }
+            }, { passive: true });
+            updateScrollProgress();
+
+            /* ======================================================================
+               SCROLL REVEAL OBSERVER
+               ====================================================================== */
+            var revealEls = document.querySelectorAll('.reveal-wrap');
+            if ('IntersectionObserver' in window && !prefersReducedMotion) {
+                var revealObserver = new IntersectionObserver(function (entries, observer) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+                revealEls.forEach(function (el) { revealObserver.observe(el); });
+            } else {
+                revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+            }
+
+            /* ======================================================================
+               MAGNETIC BUTTONS (Desktop Pointer Only)
+               ====================================================================== */
+            if (!prefersReducedMotion && !isTouchDevice) {
+                document.querySelectorAll('.magnetic-btn').forEach(function (btn) {
+                    btn.addEventListener('mousemove', function (e) {
+                        var rect = btn.getBoundingClientRect();
+                        var relX = e.clientX - rect.left - rect.width / 2;
+                        var relY = e.clientY - rect.top - rect.height / 2;
+                        btn.style.transform = 'translate3d(' + (relX * 0.2) + 'px, ' + (relY * 0.2) + 'px, 0)';
+                    });
+
+                    btn.addEventListener('mouseleave', function () {
+                        btn.style.transform = 'translate3d(0, 0, 0)';
+                    });
+                });
+            }
+
+            /* ======================================================================
+               DECOUPLED 60FPS 3D SPRING TILT + AUTO-SETTLE TERMINATION
+               ====================================================================== */
+            if (!prefersReducedMotion && !isTouchDevice) {
+                document.querySelectorAll('.bento-card').forEach(function (card) {
+                    var targetX = 0;
+                    var targetY = 0;
+                    var currentX = 0;
+                    var currentY = 0;
+                    var velocityX = 0;
+                    var velocityY = 0;
+                    var rafId = null;
+
+                    var stiffness = 320;
+                    var damping = 28;
+                    var dt = 1 / 60;
+
+                    function stepSpring() {
+                        var forceX = -stiffness * (currentX - targetX) - damping * velocityX;
+                        var forceY = -stiffness * (currentY - targetY) - damping * velocityY;
+
+                        velocityX += forceX * dt;
+                        velocityY += forceY * dt;
+                        currentX += velocityX * dt;
+                        currentY += velocityY * dt;
+
+                        var rx = -currentY * 14;
+                        var ry = currentX * 14;
+
+                        var spotX = ((currentX * 100) + 50).toFixed(2);
+                        var spotY = ((currentY * 100) + 50).toFixed(2);
+                        var glintX = ((-currentX * 100) + 50).toFixed(2);
+                        var glintY = ((-currentY * 100) + 50).toFixed(2);
+
+                        card.style.setProperty('--spotlight-x', spotX + '%');
+                        card.style.setProperty('--spotlight-y', spotY + '%');
+                        card.style.setProperty('--glint-x', glintX + '%');
+                        card.style.setProperty('--glint-y', glintY + '%');
+                        card.style.transform = 'perspective(1000px) rotateX(' + rx.toFixed(3) + 'deg) rotateY(' + ry.toFixed(3) + 'deg) translate3d(0, 0, 0)';
+
+                        var atTarget = Math.abs(currentX - targetX) < 0.0007 && Math.abs(currentY - targetY) < 0.0007;
+                        var slowEnough = Math.abs(velocityX) < 0.001 && Math.abs(velocityY) < 0.001;
+                        var settledAtRest = targetX === 0 && targetY === 0 && Math.abs(rx) < 0.01 && Math.abs(ry) < 0.01 && slowEnough;
+
+                        if (settledAtRest || (atTarget && slowEnough)) {
+                            currentX = targetX;
+                            currentY = targetY;
+                            velocityX = 0;
+                            velocityY = 0;
+                            if (targetX === 0 && targetY === 0) {
+                                card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translate3d(0, 0, 0)';
+                            }
+                            rafId = null;
+                            return;
+                        }
+
+                        rafId = window.requestAnimationFrame(stepSpring);
+                    }
+
+                    card.addEventListener('mousemove', function (e) {
+                        var rect = card.getBoundingClientRect();
+                        if (!rect.width || !rect.height) return;
+
+                        targetX = Math.max(-0.5, Math.min(0.5, (e.clientX - rect.left) / rect.width - 0.5));
+                        targetY = Math.max(-0.5, Math.min(0.5, (e.clientY - rect.top) / rect.height - 0.5));
+
+                        if (!rafId) {
+                            rafId = window.requestAnimationFrame(stepSpring);
+                        }
+                    });
+
+                    card.addEventListener('mouseleave', function () {
+                        targetX = 0;
+                        targetY = 0;
+                        if (!rafId) {
+                            rafId = window.requestAnimationFrame(stepSpring);
+                        }
+                    });
+                });
+            }
+
+            /* ======================================================================
+               PROJECT CATEGORY FILTERING
+               ====================================================================== */
+            window.filterProjects = function (category, btnEl) {
+                document.querySelectorAll('.filter-pill').forEach(function (pill) {
+                    pill.classList.remove('active', 'text-white');
+                    pill.classList.add('text-slate-300');
+                });
+                if (btnEl) {
+                    btnEl.classList.add('active', 'text-white');
+                    btnEl.classList.remove('text-slate-300');
+                }
+
+                document.querySelectorAll('.project-card-wrap').forEach(function (card) {
+                    var categories = card.getAttribute('data-category') || '';
+                    var matches = category === 'all' || categories.indexOf(category) !== -1;
+
+                    if (matches) {
+                        card.classList.remove('hidden');
+                        window.requestAnimationFrame(function () {
+                            card.classList.remove('is-filtering-out');
+                        });
+                    } else {
+                        card.classList.add('is-filtering-out');
+                        window.setTimeout(function () {
+                            if (card.classList.contains('is-filtering-out')) {
+                                card.classList.add('hidden');
+                            }
+                        }, 220);
+                    }
+                });
+            };
+
+            /* ======================================================================
+               PROJECT & STUDIO DETAIL MODAL
+               ====================================================================== */
+            window.openProjectModal = function (projectKey) {
+                var data = projectsData[projectKey];
+                var modal = document.getElementById('projectModal');
+                if (!data || !modal) return;
+
+                window.closeCommandPalette(true);
+
+                var iconWrap = document.getElementById('modalIconWrap');
+                var catEl = document.getElementById('modalCategory');
+                var titleEl = document.getElementById('modalTitle');
+                var descEl = document.getElementById('modalDesc');
+                var highlightsEl = document.getElementById('modalHighlights');
+                var tagsEl = document.getElementById('modalTags');
+
+                if (iconWrap) iconWrap.innerHTML = '<i data-lucide="' + data.icon + '" class="w-5 h-5"></i>';
+                if (catEl) catEl.textContent = data.category;
+                if (titleEl) titleEl.textContent = data.title;
+                if (descEl) descEl.textContent = data.desc;
+
+                if (highlightsEl) {
+                    highlightsEl.innerHTML = data.highlights.map(function (item) {
+                        return '<li class="flex items-start gap-2.5">' +
+                            '<span class="w-1.5 h-1.5 rounded-full theme-bg-accent mt-2 shrink-0"></span>' +
+                            '<span>' + item + '</span>' +
+                            '</li>';
+                    }).join('');
+                }
+
+                if (tagsEl) {
+                    tagsEl.innerHTML = data.tags.map(function (tag) {
+                        return '<span class="px-2.5 py-1 rounded-md liquid-pill text-slate-100">' + tag + '</span>';
+                    }).join('');
+                }
+
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                setBodyScrollLock(true);
+                refreshIcons();
+
+                window.requestAnimationFrame(function () {
+                    modal.classList.add('is-open');
+                });
+            };
+
+            window.closeProjectModal = function (immediate) {
+                var modal = document.getElementById('projectModal');
+                if (!modal || modal.classList.contains('hidden')) return;
+
+                modal.classList.remove('is-open');
+                if (immediate) {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                    setBodyScrollLock(false);
+                    return;
+                }
+                window.setTimeout(function () {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                    setBodyScrollLock(false);
+                }, 230);
+            };
+
+            /* ======================================================================
+               COMMAND PALETTE (Cmd/Ctrl + K with Prioritized Commands)
+               ====================================================================== */
+            function smoothScrollTo(targetId) {
+                var el = document.getElementById(targetId);
+                if (el) {
+                    el.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+                }
+            }
+
+            var commandItems = [
+                // Prioritized Commands
+                {
+                    label: 'Jump to Last Section / Footer',
+                    sub: 'Navigate to Connect, Command Palette & Website Creator Sri Ram R',
+                    icon: 'arrow-down-to-line',
+                    action: function () { smoothScrollTo('contact'); }
+                },
+                {
+                    label: 'View 3D Models — Spatial geometry & rendered scenes',
+                    sub: 'Open Creative Studio 3D Models preview modal',
+                    icon: 'box',
+                    action: function () { window.openProjectModal('models3d'); }
+                },
+
+                // Theme Switching Commands
+                {
+                    label: 'Switch Theme: Cyber Gold',
+                    sub: 'Default obsidian #050507 + luminous gold #F59E0B / #FBBF24',
+                    icon: 'sun',
+                    action: function () { window.applyPresetTheme('gold'); }
+                },
+                {
+                    label: 'Switch Theme: Black & Sapphire',
+                    sub: 'Pitch black #03050A + radial sapphire glow #0F2859 & #38BDF8',
+                    icon: 'sparkles',
+                    action: function () { window.applyPresetTheme('black-sapphire'); }
+                },
+                {
+                    label: 'Switch Theme: Deep Sapphire',
+                    sub: 'radial-gradient(circle at 20% 20%, #0F2859 0%, #050C1F 70%)',
+                    icon: 'droplets',
+                    action: function () { window.applyPresetTheme('sapphire'); }
+                },
+                {
+                    label: 'Switch Theme: Matte Graphite',
+                    sub: 'Carbon black #08080A + brushed titanium #94A3B8 / #CBD5E1',
+                    icon: 'moon',
+                    action: function () { window.applyPresetTheme('graphite'); }
+                },
+                {
+                    label: 'Open Custom Colour Wheel',
+                    sub: 'Pick any custom hex accent with auto luminance contrast',
+                    icon: 'pipette',
+                    action: function () {
+                        window.maximizeDock();
+                        window.toggleColourOptionBar();
+                        var picker = document.getElementById('nativeColorPicker');
+                        if (picker) picker.click();
+                    }
+                },
+
+                // Project Modals
+                {
+                    label: 'Open Project: REALIZE AI',
+                    sub: 'AI-powered stress relief chatbot',
+                    icon: 'message-square-heart',
+                    action: function () { window.openProjectModal('realize'); }
+                },
+                {
+                    label: 'Open Project: ZENOVA',
+                    sub: 'AI-based relaxation and wellness platform',
+                    icon: 'sparkles',
+                    action: function () { window.openProjectModal('zenova'); }
+                },
+                {
+                    label: 'Open Project: ORBITAL GUARDIAN',
+                    sub: 'AI-powered satellite health monitoring dashboard',
+                    icon: 'satellite',
+                    action: function () { window.openProjectModal('orbital'); }
+                },
+                {
+                    label: 'Open Project: ATTENDAI',
+                    sub: 'AI-powered attendance verification system',
+                    icon: 'scan-face',
+                    action: function () { window.openProjectModal('attendai'); }
+                },
+                {
+                    label: 'Open Project: PERSONAL PORTFOLIO',
+                    sub: '2026 Liquid Glass & spatial 3D portfolio system',
+                    icon: 'layers',
+                    action: function () { window.openProjectModal('portfolio'); }
+                },
+
+                // Section & Contact Utilities
+                {
+                    label: 'Copy Contact Email',
+                    sub: 'Copy sriram.r@example.com to clipboard',
+                    icon: 'copy',
+                    action: function () { window.copyEmail(); }
+                },
+                {
+                    label: 'Go to Featured Projects',
+                    sub: 'Section 01 // Selected Work',
+                    icon: 'folder-git-2',
+                    action: function () { smoothScrollTo('projects'); }
+                },
+                {
+                    label: 'Go to Technical & Creative Stack',
+                    sub: 'Section 02 // Capabilities',
+                    icon: 'cpu',
+                    action: function () { smoothScrollTo('skills'); }
+                },
+                {
+                    label: 'Go to Top of Page',
+                    sub: 'Sri Ram R — BUILD. CREATE. INNOVATE.',
+                    icon: 'arrow-up',
+                    action: function () { smoothScrollTo('top'); }
+                }
+            ];
+
+            var filteredCommandIndices = [];
+            var selectedCommandPos = 0;
+
+            function updateSelectedCommandHighlight() {
+                var listEl = document.getElementById('cmdResultsList');
+                if (!listEl) return;
+                var rows = listEl.querySelectorAll('.cmd-item');
+                rows.forEach(function (row, idx) {
+                    if (idx === selectedCommandPos) {
+                        row.classList.add('is-selected');
+                        row.setAttribute('aria-selected', 'true');
+                        row.scrollIntoView({ block: 'nearest' });
+                    } else {
+                        row.classList.remove('is-selected');
+                        row.setAttribute('aria-selected', 'false');
+                    }
+                });
+            }
+
+            window.renderCommandItems = function (query) {
+                var listEl = document.getElementById('cmdResultsList');
+                if (!listEl) return;
+
+                var q = String(query || '').trim().toLowerCase();
+                filteredCommandIndices = [];
+
+                commandItems.forEach(function (item, idx) {
+                    if (item.label.toLowerCase().indexOf(q) !== -1 || item.sub.toLowerCase().indexOf(q) !== -1) {
+                        filteredCommandIndices.push(idx);
+                    }
+                });
+
+                selectedCommandPos = 0;
+
+                if (filteredCommandIndices.length === 0) {
+                    listEl.innerHTML = '<div class="px-4 py-8 text-center text-xs font-mono text-slate-400">No matching commands found.</div>';
+                    return;
+                }
+
+                listEl.innerHTML = filteredCommandIndices.map(function (globalIdx, pos) {
+                    var item = commandItems[globalIdx];
+                    var selectedClass = pos === 0 ? ' is-selected' : '';
+                    return '<button type="button" role="option" aria-selected="' + (pos === 0 ? 'true' : 'false') + '" onmouseenter="setSelectedCommandPos(' + pos + ')" onclick="executeCommand(' + globalIdx + ')" class="cmd-item' + selectedClass + ' w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl border border-transparent hover:bg-white/[0.08] text-left transition-colors group cursor-pointer">' +
+                        '<div class="flex items-center gap-3 min-w-0">' +
+                        '<div class="w-8 h-8 rounded-lg theme-icon-box flex items-center justify-center shrink-0">' +
+                        '<i data-lucide="' + item.icon + '" class="w-4 h-4"></i>' +
+                        '</div>' +
+                        '<div class="min-w-0">' +
+                        '<div class="font-display text-sm font-semibold text-slate-100 group-hover:text-white truncate">' + item.label + '</div>' +
+                        '<div class="text-xs text-slate-400 truncate">' + item.sub + '</div>' +
+                        '</div>' +
+                        '</div>' +
+                        '<i data-lucide="corner-down-left" class="w-3.5 h-3.5 text-slate-400 group-hover:text-white shrink-0"></i>' +
+                        '</button>';
+                }).join('');
+
+                refreshIcons();
+            };
+
+            window.setSelectedCommandPos = function (pos) {
+                selectedCommandPos = pos;
+                updateSelectedCommandHighlight();
+            };
+
+            window.handleCommandInputKeydown = function (e) {
+                if (!filteredCommandIndices.length) return;
+
+                if (e.key === 'ArrowDown') {
+                    e.preventDefault();
+                    selectedCommandPos = (selectedCommandPos + 1) % filteredCommandIndices.length;
+                    updateSelectedCommandHighlight();
+                } else if (e.key === 'ArrowUp') {
+                    e.preventDefault();
+                    selectedCommandPos = (selectedCommandPos - 1 + filteredCommandIndices.length) % filteredCommandIndices.length;
+                    updateSelectedCommandHighlight();
+                } else if (e.key === 'Enter') {
+                    e.preventDefault();
+                    var targetGlobalIdx = filteredCommandIndices[selectedCommandPos];
+                    if (typeof targetGlobalIdx === 'number') {
+                        window.executeCommand(targetGlobalIdx);
+                    }
+                }
+            };
+
+            window.executeCommand = function (index) {
+                window.closeCommandPalette();
+                window.setTimeout(function () {
+                    if (commandItems[index] && typeof commandItems[index].action === 'function') {
+                        commandItems[index].action();
+                    }
+                }, 120);
+            };
+
+            window.openCommandPalette = function () {
+                var palette = document.getElementById('commandPalette');
+                var input = document.getElementById('cmdSearchInput');
+                if (!palette || !input) return;
+
+                window.closeProjectModal(true);
+                window.closeColourOptionBar();
+
+                input.value = '';
+                window.renderCommandItems('');
+                palette.classList.remove('hidden');
+                palette.classList.add('flex');
+                setBodyScrollLock(true);
+
+                window.requestAnimationFrame(function () {
+                    palette.classList.add('is-open');
+                    input.focus();
+                });
+            };
+
+            window.closeCommandPalette = function (immediate) {
+                var palette = document.getElementById('commandPalette');
+                if (!palette || palette.classList.contains('hidden')) return;
+
+                palette.classList.remove('is-open');
+                if (immediate) {
+                    palette.classList.add('hidden');
+                    palette.classList.remove('flex');
+                    setBodyScrollLock(false);
+                    return;
+                }
+                window.setTimeout(function () {
+                    palette.classList.add('hidden');
+                    palette.classList.remove('flex');
+                    setBodyScrollLock(false);
+                }, 210);
+            };
+
+            window.closeModalOnBackdrop = function (event, modalId) {
+                if (event && event.target && event.target.id === modalId) {
+                    if (modalId === 'projectModal') window.closeProjectModal();
+                    if (modalId === 'commandPalette') window.closeCommandPalette();
+                }
+            };
+
+            document.addEventListener('keydown', function (e) {
+                if ((e.metaKey || e.ctrlKey) && e.key && e.key.toLowerCase() === 'k') {
+                    e.preventDefault();
+                    var palette = document.getElementById('commandPalette');
+                    if (palette && palette.classList.contains('hidden')) {
+                        window.openCommandPalette();
+                    } else {
+                        window.closeCommandPalette();
+                    }
+                } else if (e.key === 'Escape') {
+                    window.closeProjectModal();
+                    window.closeCommandPalette();
+                    window.minimizeDock();
+                }
+            });
+
+            /* ======================================================================
+               CLIPBOARD EMAIL COPY (iFrame-Safe Fallback)
+               ====================================================================== */
+            var toastTimeout = null;
+            window.copyEmail = function () {
+                var emailText = 'sriram.r@example.com';
+                var copied = false;
+
+                var input = document.getElementById('hiddenEmailInput');
+                if (input) {
+                    input.value = emailText;
+                    input.classList.remove('sr-only');
+                    input.select();
+                    input.setSelectionRange(0, 99999);
+                    try {
+                        copied = document.execCommand('copy');
+                    } catch (err) {
+                        copied = false;
+                    }
+                    input.classList.add('sr-only');
+                }
+
+                if (!copied && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+                    navigator.clipboard.writeText(emailText).catch(function () { });
+                }
+
+                var btnText = document.getElementById('copyEmailText');
+                if (btnText) {
+                    btnText.textContent = 'Copied!';
+                    window.setTimeout(function () { btnText.textContent = 'Copy Email'; }, 2500);
+                }
+
+                var toast = document.getElementById('copyToast');
+                if (toast) {
+                    toast.classList.remove('hidden');
+                    toast.classList.add('flex');
+                    refreshIcons();
+
+                    if (toastTimeout) window.clearTimeout(toastTimeout);
+                    toastTimeout = window.setTimeout(function () {
+                        toast.classList.add('hidden');
+                        toast.classList.remove('flex');
+                    }, 3000);
+                }
+            };
+        })();
+    </script>
+</body>
+
+</html>
